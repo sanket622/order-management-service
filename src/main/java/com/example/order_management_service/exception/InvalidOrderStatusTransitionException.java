@@ -1,0 +1,8 @@
+package com.example.order_management_service.exception;
+
+public class InvalidOrderStatusTransitionException extends RuntimeException {
+
+    public InvalidOrderStatusTransitionException(String message) {
+        super(message);
+    }
+}
